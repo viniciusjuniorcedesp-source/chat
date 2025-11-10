@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(255, 255, 255);
+    color: white;
+}
+
+
+h1 {
+    font-family: 'Bebas Neue', cursive;
+    letter-spacing: 1px;
+    color: yellow;
+}
+
+header {
+    background-color: darkred;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: yellow;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.banner {
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: darkred;
+    background-color: rgb(255, 254, 254);
+    position: relative;
+}
+
+.banner-conteudo {
+    z-index: 2;
+    padding: 20px;
+}
+
+.banner h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.botao-principal {
+    background-color: darkred;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    /
+}
+
+.botao-principal:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+.apresentacao {
+    padding: 40px 10%;
+    text-align: center;
+    background-color: yellow;
+}
+
+.cardapio-main {
+    padding: 30px 10%;
+}
+
+.titulo-cardapio {
+    text-align: center;
+    color: black;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+}
+
+.categoria {
+    margin-bottom: 40px;
+    background-color: red;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.categoria h3 {
+    border-bottom: 3px solid blue;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: yellow;
+}
+
+.produtos-container {
+    display: flex;
+
+    gap: 4%;
+    justify-content: space-evenly;
+}
+
+.card-produto {
+    width: 250px;
+    background-color: darkred;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-produto:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.card-produto img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card-produto h4 {
+    color: blue;
+    margin: 10px 0 5px;
+}
+
+.card-produto .preco {
+    font-weight: 700;
+    color: white;
+    font-size: 1.1em;
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+
+.comprar {
+    background-color: darkblue;
+    color: white;
+    padding: 2px;
+    border: none;
+    border-radius: 5px;
+    padding-bottom: 3px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.3s;
+
+}
+
+.comprar:hover {
+    background-color: white;
+    color: darkblue;
+}
+
+.tabela-cardapio {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.tabela-cardapio th,
+.tabela-cardapio td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.tabela-cardapio th {
+    background-color: #f04e30;
+    color: white;
+    text-transform: uppercase;
+}
+
+
+.tabela-cardapio tr:hover {
+    background-color: grey;
+}
+
+footer {
+    background-color: darkred;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+
+    bottom: 0;
+    display: flex;
+}
+
+.footer {
+    background-color: darkred;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    position: fixed;
+    justify-content: space-between;
+
+}
+
+.formulario-simples {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+    border: 1px solid #ddd;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.formulario-simples h3 {
+    text-align: center;
+    font-size: 1.8em;
+    color: #a00000;
+    margin-bottom: 10px;
+}
+
+.formulario-simples p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.form-grupo-simples {
+    margin-bottom: 15px;
+}
+
+.form-grupo-simples label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.form-grupo-simples input,
+.form-grupo-simples textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.botao-enviar-simples {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #a00000;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.botao-enviar-simples:hover {
+    background-color: #7d0000;
+}
